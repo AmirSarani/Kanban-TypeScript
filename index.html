@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>vite-project</title>
+    <!-- <link rel="stylesheet" href="src/style.css" /> -->
+  </head>
+  <body class="h-screen">
+    <div class="h-full grid grid-cols-[3fr_9fr] grid-rows-[2fr_10fr]">
+      <aside class="col-start-1 col-end-2 row-start-1 row-end-3 flex flex-col">
+        <div
+          class="w-full h-[124px] border-b-gray-150 flex justify-center items-center border-b-1 border-r-1 border-b-gray-600"
+        >
+          <img
+            src="./media/kanban board-1.svg"
+            alt=""
+            class="w-[200px] h-[150px]"
+          />
+        </div>
+        <div
+          class="w-full h-[100%] flex flex-col items-center gap-[20px] justify-between border-r-1 border-b-gray-300"
+        >
+          <div
+            class="w-full h-auto flex flex-col gap-[20px] items-start justify-start pt-[20px]"
+          >
+            <p class="text-gray-400 text-[12px] ml-[20px]">ALL BOARDS (3)</p>
+
+            <div
+              class="flex items-center px-[24px] py-[14px] gap-6 w-10/12 bg-[#635fc7] rounded-r-full hover:bg-[#a19fd6] cursor-pointer"
+            >
+              <svg
+                width="16px"
+                height="16px"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M0 2.889A2.889 2.889 0 0 1 2.889 0H13.11A2.889 2.889 0 0 1 16 2.889V13.11A2.888 2.888 0 0 1 13.111 16H2.89A2.889 2.889 0 0 1 0 13.111V2.89Zm1.333 5.555v4.667c0 .859.697 1.556 1.556 1.556h6.889V8.444H1.333Zm8.445-1.333V1.333h-6.89A1.556 1.556 0 0 0 1.334 2.89V7.11h8.445Zm4.889-1.333H11.11v4.444h3.556V5.778Zm0 5.778H11.11v3.11h2a1.556 1.556 0 0 0 1.556-1.555v-1.555Zm0-7.112V2.89a1.555 1.555 0 0 0-1.556-1.556h-2v3.111h3.556Z"
+                  fill="white"
+                ></path>
+              </svg>
+              <p class="text-[16px] font-semibold dark:text-white">
+                Platform Launch
+              </p>
+            </div>
+
+            <div
+              class="flex items-center px-[24px] py-[14px] gap-6 w-10/12 rounded-r-full hover:bg-[#a19fd6] cursor-pointer"
+            >
+              <svg
+                width="16px"
+                height="16px"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M0 2.889A2.889 2.889 0 0 1 2.889 0H13.11A2.889 2.889 0 0 1 16 2.889V13.11A2.888 2.888 0 0 1 13.111 16H2.89A2.889 2.889 0 0 1 0 13.111V2.89Zm1.333 5.555v4.667c0 .859.697 1.556 1.556 1.556h6.889V8.444H1.333Zm8.445-1.333V1.333h-6.89A1.556 1.556 0 0 0 1.334 2.89V7.11h8.445Zm4.889-1.333H11.11v4.444h3.556V5.778Zm0 5.778H11.11v3.11h2a1.556 1.556 0 0 0 1.556-1.555v-1.555Zm0-7.112V2.89a1.555 1.555 0 0 0-1.556-1.556h-2v3.111h3.556Z"
+                  fill="gray"
+                ></path>
+              </svg>
+              <p
+                class="text-[16px] font-semibold dark:text-gray-400 hover:text-white"
+              >
+                Marketing Plan
+              </p>
+            </div>
+
+            <div
+              class="flex items-center px-[24px] py-[14px] gap-6 w-10/12 rounded-r-full hover:bg-[#a19fd6] cursor-pointer"
+            >
+              <svg
+                width="16px"
+                height="16px"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M0 2.889A2.889 2.889 0 0 1 2.889 0H13.11A2.889 2.889 0 0 1 16 2.889V13.11A2.888 2.888 0 0 1 13.111 16H2.89A2.889 2.889 0 0 1 0 13.111V2.89Zm1.333 5.555v4.667c0 .859.697 1.556 1.556 1.556h6.889V8.444H1.333Zm8.445-1.333V1.333h-6.89A1.556 1.556 0 0 0 1.334 2.89V7.11h8.445Zm4.889-1.333H11.11v4.444h3.556V5.778Zm0 5.778H11.11v3.11h2a1.556 1.556 0 0 0 1.556-1.555v-1.555Zm0-7.112V2.89a1.555 1.555 0 0 0-1.556-1.556h-2v3.111h3.556Z"
+                  fill="gray"
+                ></path>
+              </svg>
+              <p
+                class="text-[16px] font-semibold dark:text-gray-400 hover:text-white"
+              >
+                Roadmap
+              </p>
+            </div>
+
+            <div
+              class="flex items-center px-[24px] py-[14px] gap-6 w-10/12 rounded-r-full cursor-pointer"
+            >
+              <svg
+                width="16px"
+                height="16px"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M0 2.889A2.889 2.889 0 0 1 2.889 0H13.11A2.889 2.889 0 0 1 16 2.889V13.11A2.888 2.888 0 0 1 13.111 16H2.89A2.889 2.889 0 0 1 0 13.111V2.89Zm1.333 5.555v4.667c0 .859.697 1.556 1.556 1.556h6.889V8.444H1.333Zm8.445-1.333V1.333h-6.89A1.556 1.556 0 0 0 1.334 2.89V7.11h8.445Zm4.889-1.333H11.11v4.444h3.556V5.778Zm0 5.778H11.11v3.11h2a1.556 1.556 0 0 0 1.556-1.555v-1.555Zm0-7.112V2.89a1.555 1.555 0 0 0-1.556-1.556h-2v3.111h3.556Z"
+                  fill="#635fc7"
+                ></path>
+              </svg>
+              <p class="text-[16px] font-semibold dark:text-[#635fc7]">
+                + Create New Board
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="w-full h-[100px] flex flex-row justify-center items-center"
+          >
+            <div
+              class="flex flex-row justify-center items-center gap-[8px] bg-gray-200 py-[12px] px-[80px] rounded-[15px]"
+            >
+              <img src="./media/moon.png" alt="" class="w-[25px] h-[25px]" />
+
+              <!-- justify-end این استارت بشه جای دکمه عوض میشه -->
+
+              <div
+                class="w-[60px] h-[25px] bg-blue-600 rounded-2xl flex justify-start items-center px-[3px]"
+                id="BrnDark"
+              >
+                <div class="w-[20px] h-[80%] bg-white rounded-[70%]"></div>
+              </div>
+
+              <img src="./media/sun.png" alt="" class="w-[25px] h-[25px]" />
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <header
+        class="col-start-2 col-end-3 row-start-1 row-end-2 border-b-1 border-gray-900 flex flex-row justify-between items-center"
+      >
+        <p class="text-2xl ml-[30px]">Platform Launch</p>
+
+        <div
+          class="flex flex-row justify-between items-center gap-[30px] mr-[15px]"
+        >
+          <div
+            class="bg-[#635FC7] text-white w-[160px] h-[50px] flex justify-center items-center rounded-4xl cursor-pointer relative"
+            id="ModalClick"
+          >
+            + Add New Task
+
+            <div
+              class="fixed left-[50%] -translate-[50%] top-[50%] w-[650px] h-[480px] bg-white z-999 rounded-[30px] p-[25px] hide flex flex-col justify-centr gap-[20px]"
+              id="modal"
+            >
+              <p class="text-black">Add New Task</p>
+
+              <label for="titel" class="text-gray-500">title</label>
+              <input
+                type="text"
+                name="titel"
+                class="bg-white h-[40px] rounded-[10px] border-[2px] border-gray-600"
+              />
+
+              <label for="Description" class="text-gray-500">Description</label>
+              <input
+                type="text"
+                name="Description"
+                class="bg-white h-[80px] rounded-[10px] border-[2px] border-gray-600"
+              />
+              <!-- 
+              <label for="Subtasks" class="text-gray-500">Subtasks</label>
+              <input
+                type="text"
+                name="Subtasks"
+                class="bg-white border-black h-[40px] rounded-[10px]"
+              />
+
+              <div
+                class="w-[100%] h-[40px] bg-gray-300 flex justify-center items-center rounded-[30px]"
+              >
+                <p class="text-blue-600 text-[13px]">+ Add New Subtask</p>
+              </div> -->
+
+              <label for="Status">Status</label>
+              <select
+                name="Status"
+                class="text-black border-[2px] border-gray-600"
+              >
+                <option value="TODO">TODO</option>
+                <option value="Done">Done</option>
+                <option value="Doing">Doing</option>
+              </select>
+
+              <div
+                class="w-[100%] h-[40px] bg-blue-500 flex justify-center items-center rounded-[30px]"
+                id="CreatTack"
+              >
+                <p class="text-white text-[16px]">Create Task</p>
+              </div>
+            </div>
+          </div>
+
+          <svg
+            class="cursor-pointer"
+            fill="#6b7280"
+            width="26px"
+            height="26px"
+            viewBox="0 0 32 32"
+            enable-background="new 0 0 32 32"
+            id="Glyph"
+            version="1.1"
+            xml:space="preserve"
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          >
+            <path
+              d="M13,16c0,1.654,1.346,3,3,3s3-1.346,3-3s-1.346-3-3-3S13,14.346,13,16z"
+              id="XMLID_294_"
+            />
+            <path
+              d="M13,26c0,1.654,1.346,3,3,3s3-1.346,3-3s-1.346-3-3-3S13,24.346,13,26z"
+              id="XMLID_295_"
+            />
+            <path
+              d="M13,6c0,1.654,1.346,3,3,3s3-1.346,3-3s-1.346-3-3-3S13,4.346,13,6z"
+              id="XMLID_297_"
+            />
+          </svg>
+        </div>
+      </header>
+
+      <main
+        class="bg-gray-100 col-start-2 col-end-3 row-start-2 row-end-3 flex flex-row overflow-y-scroll"
+      >
+        <div
+          id="TODODiv"
+          class="w-[33%] flex flex-col justify-start items-center pt-[20px] gap-[20px]"
+        >
+          <div class="flex flex-row gap-[10px]">
+            <div class="w-[20px] h-[20px] bg-blue-500 rounded-[50%]"></div>
+            <p class="text-gray-500">TODO (4)</p>
+          </div>
+
+          <div
+            class="w-[260px] h-[110px] bg-white rounded-[20px] flex flex-col justify-center items-start gap-[10px] p-[20px] hover:bg-gray-300 hover:text-gray-500 cursor-pointer shadow-2xl shadow-gray-600 hover:shadow"
+          >
+            <p class="">Build UI for onboarding flow</p>
+
+            <p class="text-gray-400">0 of 1 subtasks</p>
+          </div>
+        </div>
+
+        <div
+          class="w-[33%] flex flex-col justify-start items-center pt-[20px] gap-[20px]"
+          id="DoingDiv"
+        >
+          <div class="flex flex-row gap-[10px]">
+            <div class="w-[20px] h-[20px] bg-blue-900 rounded-[50%]"></div>
+            <p class="text-gray-500">DOING (8)</p>
+          </div>
+
+          <div
+            class="w-[260px] h-[110px] bg-white rounded-[20px] flex flex-col justify-center items-start gap-[10px] p-[20px] hover:bg-gray-300 hover:text-gray-500 cursor-pointer shadow-2xl shadow-gray-600 hover:shadow"
+          >
+            <p class="">Build UI for onboarding flow</p>
+
+            <p class="text-gray-400">0 of 1 subtasks</p>
+          </div>
+        </div>
+
+        <div
+          class="w-[33%] flex flex-col justify-start items-center pt-[20px] gap-[20px]"
+          id="DoneDiv"
+        >
+          <div class="flex flex-row gap-[10px]">
+            <div class="w-[20px] h-[20px] bg-green-600 rounded-[50%]"></div>
+            <p class="text-gray-500">Done (8)</p>
+          </div>
+
+          <div
+            class="w-[260px] h-[110px] bg-white rounded-[20px] flex flex-col justify-center items-start gap-[10px] p-[20px] hover:bg-gray-300 hover:text-gray-500 cursor-pointer shadow-2xl shadow-gray-600 hover:shadow"
+          >
+            <p class="">Build UI for onboarding flow</p>
+
+            <p class="text-gray-400">0 of 1 subtasks</p>
+          </div>
+        </div>
+        <!-- 
+        <div
+          class="bg-linear-to-b from-gray-500 to-yellow-100 w-[10%] flex justify-center items-center"
+        >
+          <p class="text-3xl text-gray-500 hover:text-blue-600 cursor-pointer">
+            + New <br />
+            Coulmn
+          </p>
+        </div> -->
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
